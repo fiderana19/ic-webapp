@@ -4,18 +4,18 @@ metadata:
   name: postgres
   namespace: ic-webapp
   labels:
-    app: ic-webapp
+    app: postgres
     env: prod
 spec:
   replicas: 1
   selector:
     matchLabels:
-      app: ic-webapp
+      app: postgres
 
   template:
     metadata:
       labels:
-        app: ic-webapp
+        app: postgres
 
     spec:
       containers:

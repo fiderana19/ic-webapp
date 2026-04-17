@@ -4,14 +4,14 @@ metadata:
   name: postgres
   namespace: ic-webapp
   labels:
-    app: ic-webapp
+    app: postgres
     env: prod
 spec:
   selector:
-    app: ic-webapp
+    app: postgres
   type: ClusterIP
   ports:
-  - name: ic-webapp
+  - name: postgres
     protocol: TCP
     port: 5432
     targetPort: 5432
